@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            height: 150px;
+            width: 150px;
+            border: 2px solid black;
+             border-radius:100% ;
+             opacity: 1;
+        }
+        .kyzyl{
+            background-color: red;
+        }
+        .sary{
+            background-color: yellow;
+        }
+        .jashyl{
+            background-color: green;
+        }
+        .active{
+            opacity: 1;
+        }
+        button{
+            width: 200px;
+            height: 100px;
+            font-size: xx-large;
+        }
+    </style>
+    <script>
+        let Light = 0
+        function svetofor(){
+            if(Light == 0) {
+                document.getElementById
+                ("kyzyl").classList.add("active")
+            }
+            if (Light == 1){
+                document.getElementById
+                ("sary").classList.add("active")
+                
+                
+            }
+        }
+    </script>
+</head>
+<body>
+    <div class="kyzyl" id="kyzyl"></div>
+    <div class="sary" id="sary"></div>
+    <div class="jashyl" id="jashyl"></div>
+    <button onclick="svetofor()">Next Light</button>
+</body>
+</html>

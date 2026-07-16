@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            scroll-behavior: smooth;
+        }
+        div{
+            border: 1px solid black;
+            text-align: center;
+        }
+        .menu div:hover{
+            background-color: fuchsia
+        }
+
+        .menu{
+            background-color: rgb(121,167,219);
+            border: 1px solid red;
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .about-me,
+        .my-projects{
+            height: 100vh;
+        }
+    </style>
+</head>
+<body>
+    <div class="menu">
+        <div><a href="#3">home</a></div>
+     <div><a href="#1">about me</a></div>
+     <div><a href="#2">my projects</a></div>
+     </div>
+     <div class="about-me" id="1">
+        <h1> About me</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem expedita ea commodi vel autem quia neque consectetur labore, eius eos! Cumque, iste iure pariatur repellat aliquid nobis eligendi magni ipsum.</p>
+     </div>
+     <div class="my-projects" id="2">
+        <h1>my projects</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus laudantium consequatur quaerat quisquam beatae necessitatibus reprehenderit earum tempora. Ex, a iusto. Quis molestias voluptate laboriosam aperiam veniam in suscipit quae.
+        </p>
+     </div>
+</body>
+</html>
